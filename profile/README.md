@@ -1,18 +1,11 @@
 ## Beksoft ApS
-Danish Software Development Company
 
-<p>We make professional webbased it systems for computers, mobile and cloud</p>
-<p>Our main technologies are based on Go, JavaScript+(HTML/CSS)</p>
-<p>Read more about us on https://beksoft.dk and feel free to follow us</p>
+Danish software company. We develop, run and maintain cloud-native software, with a focus on security and stable operations.
 
-<p>Please note: Most of our repositories are private, send an email to lars@beksoft.dk to become a contributor</p>
-<!--
+- **Development:** services, APIs, web applications and integrations
+- **Operations:** containers, automated releases, monitoring and backups
+- **Security:** least privilege, multi-step login, encrypted traffic and separate networks
 
-**Here are some ideas to get you started:**
+Our speciality is **Go**. We also work with JavaScript, HTML and CSS, Docker, Kubernetes and Caddy.
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+Most of our repositories are private. Read more at [beksoft.dk](https://beksoft.dk).
